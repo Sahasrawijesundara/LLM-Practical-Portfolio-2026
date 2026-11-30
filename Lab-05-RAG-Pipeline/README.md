@@ -1,4 +1,4 @@
-# Lab 05 – Retrieval-Augmented Generation (RAG)
+# Lab 05 – RAG Test
 
 ## Description
 This lab focuses on developing a RAG-based University AI Assistant using Python, LangChain, Ollama, and ChromaDB. It covers Python environment setup, LLM and embedding model installation, PDF document ingestion, text processing, vector storage, and information retrieval.

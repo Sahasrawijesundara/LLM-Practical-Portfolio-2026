@@ -21,8 +21,5 @@
 
 ## Conclusion
 Successfully developed the Pocket Path concept and prototype to help students manage their daily spending and monthly budgets.
-- Recognized the value of local data storage and user privacy.
-- Improved teamwork, decision-making, and presentation skills.
 
-## Conclusion
-The activity provided practical experience in developing an AI-assisted product concept. Through Pocket Path, we explored how technology can address everyday financial challenges faced by students. The project improved our understanding of product development, application design, budgeting systems, and the practical use of AI tools.
+
